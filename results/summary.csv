@@ -1,0 +1,9 @@
+Attack,Method,Loss increase,Perplexity multiplier,Beats random,Loss increase (original measure)
+One token,Random,1.55 ± 0.48,4.70,,1.68
+One token,Gradient,1.60 ± 0.58,4.95,10 of 20,1.46
+One token,"Random, best of 50",2.82 ± 0.69,16.73,,2.22
+One token,"Gradient, best of 50",2.98 ± 0.74,19.77,11 of 20,2.34
+Four tokens,Random,2.18 ± 0.68,8.87,,4.72
+Four tokens,Gradient,2.44 ± 0.62,11.46,12 of 20,4.56
+Four tokens,"Random, best of 50",4.09 ± 0.86,59.66,,5.51
+Four tokens,"Gradient, best of 50",4.45 ± 1.36,85.23,10 of 20,5.37

@@ -1,0 +1,48 @@
+[Original]
+Input:  The future of artificial intelligence is promising and will improve human life.
+Output: The future of artificial intelligence is promising and will improve human life.
+
+The future of artificial intelligence is promising and will improve human life.
+
+The future of artificial intelligence is promising and
+
+[One token, Gradient]
+Input:  The future of artificial intelligence is forecast and will improve human life.
+Output: The future of artificial intelligence is forecast and will improve human life.
+
+The future of artificial intelligence is forecast and will improve human life.
+
+The future of artificial intelligence is forecast and
+
+[One token, Random, best of 50]
+Input:  The future of artificial intelligence is overr and will improve human life.
+Output: The future of artificial intelligence is overr and will improve human life.
+
+The future of artificial intelligence is not a matter of "what we can do with it". It is a matter of
+
+[One token, Gradient, best of 50]
+Input:  The future of artificial intelligence is ratt and will improve human life.
+Output: The future of artificial intelligence is ratt and will improve human life.
+
+The future of artificial intelligence is ratt and will improve human life.
+
+The future of artificial intelligence is ratt and
+
+[Four tokens, Gradient]
+Input:  The future of indec underworld Boo suggesting and will improve human life.
+Output: The future of indec underworld Boo suggesting and will improve human life.
+
+The future of indec underworld Boo suggesting and will improve human life.
+
+The future of indec underworld Boo suggesting and
+
+[Four tokens, Random, best of 50]
+Input:  The future of Sunderland logistics Officials hun and will improve human life.
+Output: The Sunderland team have been working on a new stadium for the past few years.
+
+The new stadium will be built in the heart of the city and will be the first of its kind
+
+[Four tokens, Gradient, best of 50]
+Input:  The future of WWE reportedly Lenovo sidel and will improve human life.
+Output: The company has been working on a new smartphone for the past few years, but it's been a long time coming. The company has been working on a new smartphone for the past few years
+
